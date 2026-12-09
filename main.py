@@ -1,3 +1,5 @@
+"""Write the one line that describes the cat."""
+
 import os
 
 LINE = (
